@@ -1,0 +1,1 @@
+Knowledge dump for collecting and synthesizing things I learn.
