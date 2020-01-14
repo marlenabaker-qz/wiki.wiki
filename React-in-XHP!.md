@@ -9,3 +9,5 @@ https://github.com/hhvm/xhp-js-example
 PM2 with next?
 
 https://reactjs.org/docs/add-react-to-a-website.html
+
+renderReactAppToDOM
