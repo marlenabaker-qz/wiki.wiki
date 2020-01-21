@@ -1,0 +1,1 @@
+[Grooming Guidelines Doc](https://docs.google.com/document/d/11FFJFObtdJenTIhQNbfV98l2cyV_pkjWRGW9dnzh0xc/edit)
