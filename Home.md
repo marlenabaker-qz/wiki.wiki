@@ -8,7 +8,11 @@ Knowledge dump for collecting and synthesizing things I learn.
     * [renderReactApptoDOM](https://github.com/marlenabaker-qz/wiki/wiki/renderReactAppToDOM)
   * Next.js
     * [Brainstorming w/ Annie](https://github.com/marlenabaker-qz/wiki/wiki/Next.js-Qs)
-    * [Build Time](https://github.com/marlenabaker-qz/wiki/wiki/Build-Time)
+    * [Pros and Cons](https://github.com/marlenabaker-qz/wiki/wiki/Pros-and-Cons)
+    * [Needs audit](https://github.com/marlenabaker-qz/wiki/wiki/Audit-what-we-would-need)
+      * [Build Time](https://github.com/marlenabaker-qz/wiki/wiki/Build-Time)
+      * [Infra Work](https://github.com/marlenabaker-qz/wiki/wiki/Infra-work)
+    * [Unknown](https://github.com/marlenabaker-qz/wiki/wiki/Unknowns)
 * P4 Error Logging
 * [P5 A11y](https://github.com/marlenabaker-qz/wiki/wiki/P5-A11y)
 
