@@ -8,6 +8,7 @@ Knowledge dump for collecting and synthesizing things I learn.
     * [renderReactApptoDOM](https://github.com/marlenabaker-qz/wiki/wiki/renderReactAppToDOM)
   * Next.js
     * [Brainstorming w/ Annie](https://github.com/marlenabaker-qz/wiki/wiki/Next.js-Qs)
+    * [Build Time](https://github.com/marlenabaker-qz/wiki/wiki/Build-Time)
 * P4 Error Logging
 * [P5 A11y](https://github.com/marlenabaker-qz/wiki/wiki/P5-A11y)
 
