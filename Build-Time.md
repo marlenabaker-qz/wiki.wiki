@@ -9,7 +9,8 @@
 * Static HTML Export
   * [Docs](https://nextjs.org/docs/advanced-features/static-html-export)
   * [Example](https://github.com/zeit/next.js/tree/canary/examples/with-static-export)
-  * On start (deploy), pre-generates the app as HTML, including async calls, and stores them locally, then serves it up as a fully functioning React app. 
+  * On start (deploy), pre-generates the app as HTML, including async calls, and stores them locally, then serves it up as a fully functioning React app.
+  * Chron job runs `next export` behind the scenes? 
 * getInitialProps
   * [Docs](https://nextjs.org/docs/api-reference/data-fetching/getInitialProps)
   * If you use next export with getInitialProps there is another problem that surfaces. getInitialProps is called at build time (which is great), but then when you use next/link to move between pages getInitialProps is called client-side, instead of using the next export result. [Source](https://github.com/zeit/next.js/issues/9524)
