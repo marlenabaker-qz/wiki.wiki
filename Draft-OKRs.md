@@ -11,4 +11,4 @@
 * Increase coverage of the Set Page components with axe-a11y tests by 50%
 * Include axe-a11y tests on all new react components
 * Increase e2e a11y test coverage on Topic Pages by 30%
-* Assess comprehensive auditing tools by auditing the Details Page
+* Do a comprehensive audit of the Details Page
