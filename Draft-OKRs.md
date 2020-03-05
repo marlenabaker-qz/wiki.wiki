@@ -1,6 +1,7 @@
 ### Build a knowledge base of issues on the Set Page so that we can diagnose and prioritize them for Q3.
 * Have 80% of current errors attributed to the Set Page tracked in Jira
 * Record all new persistent issues in Jira
+* Set up an error dashboard to track errors on pages we own
 
 ### Improve performance by lowering time to user interaction
 * Reduce Topics Page JS bundle size by 5%
