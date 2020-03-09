@@ -11,5 +11,5 @@
 ### Gain an understanding of current Accessibility issues in order to scope and prioritize improvements for Q3. 
 * Increase coverage of the Set Page components with axe-a11y tests by 50%
 * Include axe-a11y tests on all new react components
-* Increase e2e a11y test coverage on Topic Pages by 30%
+* Implement tooling to allow a11y tests on XHP pages
 * Do a comprehensive audit of the Details Page
