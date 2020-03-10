@@ -8,8 +8,13 @@
 * Decrease Set Page time to FCP by 5%
 * Reduce latency to user interaction by splitting load tasks and unblocking user initiated events on Set Page
 
-### Gain an understanding of current Accessibility issues in order to scope and prioritize improvements for Q3. 
-* Increase coverage of the Set Page components with axe-a11y tests by 50%
-* Include axe-a11y tests on 100% of new react components
-* Implement tooling to allow a11y tests on XHP pages
-* Do a comprehensive audit of the Details Page
+Outcome	Gain an understanding of current Accessibility issues in order to scope and prioritize improvements for Q3	
+1.1	Increase coverage of Set Page components with axe-a11y tests by 50%	"Green: >= 50% increase
+Yellow >= 40% increase
+Red < 30% increase"
+1.2	Include axe-a11y tests on 100% of new react components	"Green = 100% of new components
+Yellow >= 80% of new components
+Red < 60% of new components"
+1.3	Do a comprehensive accessibility audit of the Details Page resulting in a list of improvements needed	"Green = audit done and acrtion items recorded
+Yellow = audit done, no action items synthasized
+Red = no audit"
