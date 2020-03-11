@@ -21,11 +21,7 @@ For SRE Ticket
 * PRODDB ticket
   * Summarize what you are trying to accomplish with this change and how it contributes to the solution.
     * In order to reduce load on QSessions, we are updating this table to handle 'selected_only' scores. This will allow us to double the calls moved to this table rather than sessions. 
-  * Schema patch SQL statement
-```
-ALTER TABLE high_scores 
-	ADD `selected_only` tinyint(1) unsigned DEFAULT 0 NOT NULL
-```
+  * Schema patch SQL statement: `ALTER TABLE high_scores ADD `selected_only` tinyint(1) unsigned DEFAULT 0 NOT NULL`
   * How data is to be inserted
     * With a chron job
   * How data is to be queried
