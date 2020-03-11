@@ -7,9 +7,9 @@
   * Dev work to update table
     * [Updated YAML file PR](https://github.com/quizlet/quizlet-shared-config/pull/758)
     * [Generated files update PR](https://github.com/quizlet/quizlet-web/pull/28006)
-  * [SEO Update the logic when storing a rating that sets the value of the is_admin flag in the ratings table](https://quizlet.atlassian.net/browse/SEO-477)
 * Update the cron job for the high scores
   * classes/tasks/PopulateHighScoresAsyncTask.php
+  * [SEO Update the logic when storing a rating that sets the value of the is_admin flag in the ratings table](https://quizlet.atlassian.net/browse/SEO-477)
 * Run a backfill
   * [Backfill the is_admin column on the ratings table (approx 2k records)](https://quizlet.atlassian.net/browse/SEO-476)
   * Backfill would need to query Sessions for high scores by unique user and mode pair with 'selected_only = true'
