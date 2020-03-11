@@ -1,3 +1,4 @@
+# Research
 * Add column to table to flag a score as 'starred'
   * [High Scores Table](https://quizlet.atlassian.net/wiki/spaces/ENG/pages/208764929/High+Scores+Table)
   * [SEO Add is_admin column to the ratings table](https://quizlet.atlassian.net/browse/SEO-475)
@@ -16,8 +17,10 @@
   * Safe to assume all existing records are false?
 * Update WebSetsController to get starred high scores from the table
 
----
-For SRE Ticket
+
+***
+
+# For SRE Ticket
 * PRODDB ticket
   * Summarize what you are trying to accomplish with this change and how it contributes to the solution.
     * In order to reduce load on QSessions, we are updating this table to handle 'selected_only' scores. This will allow us to double the calls moved to this table rather than sessions. 
@@ -39,3 +42,13 @@ ALTER TABLE ratings
 	ADD `is_user_admin` tinyint(1) unsigned DEFAULT 0 NOT NULL,
 	ADD INDEX is_user_admin (`is_user_admin`);
 ```
+
+***
+# Summary of Work
+
+* Work with SRE on PRODDB ticket
+* Implement schema update
+* Work with SRE to roll out schema update
+* Update `PopulateHighScoresAsyncTask.php`
+* Run backfill to populate column for existing high scores and `selected_only` high scores
+* Update WebSetsController to use the `high_scores` table for `starred` high scores
