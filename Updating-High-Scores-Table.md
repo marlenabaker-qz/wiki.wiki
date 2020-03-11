@@ -1,7 +1,8 @@
 * Add column to table to flag a score as 'starred'
-  * [Add is_admin column to the ratings table](https://quizlet.atlassian.net/browse/SEO-475)
+  * [SEO Add is_admin column to the ratings table](https://quizlet.atlassian.net/browse/SEO-475)
+  * [PRODDB Schema update for 'ratings' table](https://quizlet.atlassian.net/browse/PRODDB-128)
   * [How To Deploy a Production Schema Patch](https://quizlet.atlassian.net/wiki/spaces/P/pages/28278938/How+To+Deploy+a+Production+Schema+Patch)
-  * [Update the logic when storing a rating that sets the value of the is_admin flag in the ratings table](https://quizlet.atlassian.net/browse/SEO-477)
+  * [SEO Update the logic when storing a rating that sets the value of the is_admin flag in the ratings table](https://quizlet.atlassian.net/browse/SEO-477)
 * Update the cron job for the high scores
 * Run a backfill
   * [Backfill the is_admin column on the ratings table (approx 2k records)](https://quizlet.atlassian.net/browse/SEO-476)
@@ -18,3 +19,11 @@ For SRE Ticket
   * Fields that should be used as indices
   * Approximate number of rows in the tab
 * Post a link to the open ticket in Slack #prod so that an SRE can claim it.
+
+
+Paul's patch sql
+```
+ALTER TABLE ratings 
+	ADD `is_user_admin` tinyint(1) unsigned DEFAULT 0 NOT NULL,
+	ADD INDEX is_user_admin (`is_user_admin`);
+```
