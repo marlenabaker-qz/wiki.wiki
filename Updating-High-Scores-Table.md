@@ -1,7 +1,11 @@
 * Add column to table to flag a score as 'starred'
   * [SEO Add is_admin column to the ratings table](https://quizlet.atlassian.net/browse/SEO-475)
-  * [PRODDB Schema update for 'ratings' table](https://quizlet.atlassian.net/browse/PRODDB-128)
-  * [How To Deploy a Production Schema Patch](https://quizlet.atlassian.net/wiki/spaces/P/pages/28278938/How+To+Deploy+a+Production+Schema+Patch)
+  * [How To Deploy a Production Schema Patch]
+  * PRODB Ticket
+    * [PRODDB Schema update for 'ratings' table](https://quizlet.atlassian.net/browse/PRODDB-128)
+  (https://quizlet.atlassian.net/wiki/spaces/P/pages/28278938/How+To+Deploy+a+Production+Schema+Patch)
+  * Dev work to update table
+    * [Updated YAML file PR](https://github.com/quizlet/quizlet-shared-config/pull/758)
   * [SEO Update the logic when storing a rating that sets the value of the is_admin flag in the ratings table](https://quizlet.atlassian.net/browse/SEO-477)
 * Update the cron job for the high scores
 * Run a backfill
