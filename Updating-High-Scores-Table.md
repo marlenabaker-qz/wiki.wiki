@@ -5,6 +5,7 @@
     * [PRODDB Schema update for 'ratings' table](https://quizlet.atlassian.net/browse/PRODDB-128)
   * Dev work to update table
     * [Updated YAML file PR](https://github.com/quizlet/quizlet-shared-config/pull/758)
+    * [Generated files update PR](https://github.com/quizlet/quizlet-web/pull/28006)
   * [SEO Update the logic when storing a rating that sets the value of the is_admin flag in the ratings table](https://quizlet.atlassian.net/browse/SEO-477)
 * Update the cron job for the high scores
 * Run a backfill
