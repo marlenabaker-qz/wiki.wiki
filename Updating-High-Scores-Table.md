@@ -1,6 +1,6 @@
 * Add column to table to flag a score as 'starred'
   * [SEO Add is_admin column to the ratings table](https://quizlet.atlassian.net/browse/SEO-475)
-  * [How To Deploy a Production Schema Patch]  (https://quizlet.atlassian.net/wiki/spaces/P/pages/28278938/How+To+Deploy+a+Production+Schema+Patch)
+  * [How To Deploy a Production Schema Patch](https://quizlet.atlassian.net/wiki/spaces/P/pages/28278938/How+To+Deploy+a+Production+Schema+Patch)
   * PRODB Ticket
     * [PRODDB Schema update for 'ratings' table](https://quizlet.atlassian.net/browse/PRODDB-128)
   * Dev work to update table
