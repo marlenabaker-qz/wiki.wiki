@@ -28,7 +28,7 @@ For SRE Ticket
     * With each query to fetch the users' high scores
   * Expected system loads
   * Fields that should be used as indices
-   * none?
+    * none?
   * Approximate number of rows in the table
 * Post a link to the open ticket in Slack #prod so that an SRE can claim it.
 
